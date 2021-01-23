@@ -1,4 +1,4 @@
-# **# Welcome to the Enigma wiki!**
+# ** Welcome to the Enigma wiki!**
 
 ## Introduction to the tool
 
