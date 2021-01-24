@@ -25,5 +25,5 @@ Per month: 600000
 
 
 
-
+## Remember to replace the virustotal api key with your own as our academic API key may expire in a few months
 
