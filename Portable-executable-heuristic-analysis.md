@@ -34,8 +34,7 @@ Another existing solution, CFF Explorer, does not have correlation capabilities 
 In our PE module, rulesets (imports) are scalable in the sense that the user(s) can add their own patterns in and fine tune the severity based on their needs. 
 
 
-## Report issues
-PE heuristic analysis related issues, contact [@vangeance666](https://github.com/vangeance666)
+
 
 
 
